@@ -1,3 +1,6 @@
+[![Minishell CI](https://github.com/alexey0b/minishell/actions/workflows/ci.yaml/badge.svg)](https://github.com/alexey0b/minishell/actions/workflows/ci.yaml)
+[![Coverage Status](https://coveralls.io/repos/github/alexey0b/minishell/badge.svg?branch=main)](https://coveralls.io/github/alexey0b/minishell?branch=main)
+
 # 👶🏼 Minishell
 
 A lightweight shell implementation in Go with pipe support and builtin commands.
