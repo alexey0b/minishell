@@ -1,0 +1,25 @@
+version: "2"
+
+linters:
+  enable:
+    - dupl
+    - gocritic
+    - gosec
+
+  settings:
+    errcheck:
+      exclude-functions:
+        - fmt.Fprintln
+        - fmt.Fprintf
+        - fmt.Fprint
+        - (*text/tabwriter.Writer).Flush
+
+severity:
+  default: error
+
+output:
+  formats:
+    text:
+      path: stdout
+      print-linter-name: true
+      colors: true
